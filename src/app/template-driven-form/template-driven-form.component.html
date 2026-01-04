@@ -1,0 +1,36 @@
+<form #addCustomerForm="ngForm"> 
+    <label>Customer Name</label> 
+    <input type="text" id="custname" name="custname" [(ngModel)]="custname"/><br/><br/> 
+    
+    <label>Terms and Condition</label> 
+    <input type="checkbox" id="terms" name="terms" [(ngModel)]="terms" /><br/><br/> 
+    
+    <label>Type of Customer</label> 
+    <select name="custType" [(ngModel)]="custType"> 
+        <option>Premium</option> 
+        <option>Standard</option> 
+    </select> <br/><br/> 
+
+    <label>All About</label> 
+    <input type="text" id="discription" name="discription" [(ngModel)]="discription" /><br/><br/> 
+    
+    <button (click)="add(addCustomerForm)" [disabled]="!(addCustomerForm.valid)">submit</button> <br><br>
+    <button (click)="loadData(addCustomerForm)">Load Sample Form</button> <br><br>
+
+    <h1>{{customerDetails.custname}}</h1>
+    <h1>{{customerDetails.custType}}</h1>
+    <h1>{{customerDetails.terms}}</h1>
+    <h1>{{customerDetails.discription}}</h1>
+</form>
+
+<table border="2"> <thead> <tr> <th>Name</th> <th>Terms</th> <th>decsription</th> <th>Type</th> </tr>
+</thead>   
+<tbody>  
+    <tr *ngFor="let customer of customerArray">  
+        <td>{{customer.custname}}</td>  
+        <td>{{customer.terms}}</td>  
+        <td>{{customer.discription}}</td>  
+        <td>{{customer.custType}}</td>  
+    </tr>  
+</tbody>         
+</table>

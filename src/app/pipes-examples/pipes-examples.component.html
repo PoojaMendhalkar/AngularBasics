@@ -1,0 +1,27 @@
+<p>pipesexample works!</p> 
+<h1>{{password.length}}</h1> 
+<h1>{{sname|lowercase}}</h1> 
+<h1>{{sname|uppercase}}</h1> 
+<h1>{{lname|lowercase}}</h1>
+<h1>{{totalPer|percent}}</h1> 
+<h1>{{amount|currency:'CAD'}}</h1> 
+
+<!-- <h1>{{amount|currency:'INR':symbol:'2.1-2'}}</h1> --> 
+ <h1>{{0.3452718963|percent:'4.0-3'}}</h1> 
+ <h1>{{0.3452718963|percent:'4.7-8'}}</h1> 
+ <h1>{{obj|json}}</h1> <h1>{{dob|date}}</h1> 
+ 
+ <!-- PARAMETRIZED PIPE --> 
+  <h1>{{amount|currency:'INR}}</h1> 
+  <h1>{{dob|date:'short'}}</h1> 
+  <h1>{{dob|date:'medium'}}</h1> 
+  <h1>{{dob|date:'long'}}</h1> 
+  <h1>{{dob|date:'full'}}</h1> 
+  <h1>{{dob|date:'shortDate'}}</h1> 
+  <h1>Chained Pipe</h1> 
+  <h1>{{dob|date:'full'|uppercase}}</h1> 
+  <h1>Custom Pipes</h1> 
+  
+  <!-- <h1>{{celsius|fahr}}</h1> --> 
+   <input type="text" [(ngModel)]="celsius"/> 
+   <h1>{{celsius|fahr}}</h1>

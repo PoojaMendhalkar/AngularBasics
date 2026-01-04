@@ -1,0 +1,10 @@
+<h2>Count: {{count()}}</h2>
+<button (click)="increment()">+</button>
+<button (click)="decrement()">-</button>
+<p>Total price:{{ total() }}</p>
+<select [ngModel]="quantity()" (change)="onQtySelected($any($event.target).value)">
+    <option disabled value="">--select a quantity--</option>
+    <option *ngFor="let q of  qtyAvailable()">
+    {{q}}
+    </option> 
+</select>

@@ -1,0 +1,23 @@
+.myclass{
+color:brown;
+background-color: yellow;
+border-radius: 5px;
+border: 2px solid black;
+margin: auto;
+}
+.adminClass{
+color:orange;
+background-color: black;
+border-radius: 5px;
+border: 2px solid black;
+margin: auto;
+width: fit-content;
+}
+.userClass{
+color:violet;
+background-color: purple;
+border-radius: 5px;
+border: 2px solid black;
+margin: auto;
+width: fit-content;
+}

@@ -1,0 +1,26 @@
+<p>attriute-directive works!</p> 
+<!-- Ngstyle --> 
+<h1 style="color: red">STatic style attribute</h1> 
+<div *ngIf="isAdmin else user1"> 
+    <h1 [ngStyle]="{'color':adminTextColor,'background-color':'blue'}">Hello Admin</h1> 
+</div> 
+<ng-template #user1> 
+    <h1 [ngStyle]="{'color':userTextColor,'border':'2px solid brown'}">Hello User</h1> 
+</ng-template> 
+
+<!-- ngClass --> 
+<h1>Attribute binding-ngClass</h1> 
+<div class="myclass"> my class content </div>
+<div *ngIf="isAdmin else user1"> 
+    <h1 [ngClass]="'adminClass'">Hello Admin</h1> 
+</div> 
+<ng-template #user1> 
+    <h1 [ngClass]="'userClass'">Hello user</h1> 
+</ng-template> 
+<h1 [ngClass]="isAdmin?'adminClass':'userClass'">Hello John</h1>
+
+<h1>custom directive</h1>
+<p appHighlight>lets highlight it using custom directive</p>
+<div appHighlight>
+    Lets highlight this div using custom directive
+</div>

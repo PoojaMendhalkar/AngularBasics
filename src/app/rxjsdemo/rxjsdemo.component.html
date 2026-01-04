@@ -1,0 +1,12 @@
+<h1>OBSERVABLES</h1><br>
+<button (click)="display()">Show Observables</button><br>
+<button (click)="extract()">Extract data from  Observables</button><br>
+<button (click)="displaySquaredObservable()">Show Square of observable2</button><br/>
+<button (click)="displayEvenObservable()">Show Even  of observable2</button><br/>
+<button (click)="displayResult()">Show Result-square+condition</button><br/>
+<button (click)="start()">Start</button><br/>
+{{time}}<br>
+<button (click)="stop()">Stop</button><br/>
+<h1>Observable using async pipe</h1> <br>
+<h2 *ngFor="let n of (no$|async)">{{n}}</h2> <br>
+<h1>Observable using json pipe</h1> <h2>{{student|json}}</h2><br>

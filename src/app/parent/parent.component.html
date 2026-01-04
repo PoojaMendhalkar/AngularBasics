@@ -1,0 +1,16 @@
+<!-- <h3>This is Parent Component {{message}}</h3>
+<app-child [inputMessage]="message" (myeventEmitter)="recieveMessage($event)"></app-child>
+
+<i>The message recievd from child component is {{varToRec}}</i> -->
+
+<h1>EXAMPLE2</h1>
+<input type="number" placeholder="enter a no"
+class="form-control" [(ngModel)]="number1"/>
+<br/>
+<input type="number" placeholder="enter a no"
+class="form-control" [(ngModel)]="number2"/>
+
+<p>number 1:{{number1}}</p>
+<p>number 2:{{number2}}</p>
+<app-child [num1]="number1" [num2]="number2" (resultEmitter)="getResult($event)"></app-child>
+<b>The result sent from child is {{collectResult}}</b>

@@ -1,0 +1,66 @@
+<h1>using ngIf</h1> 
+<br> 
+<input type="number" placeholder="enter your age" [(ngModel)]="age"/> 
+<h3 class="mt-4">Age eneterd id {{age}}</h3> 
+<p *ngIf="age<1||age>100">Invalid Age</p> 
+<p *ngIf="age>=18">You are major</p>
+<p *ngIf="age<18 && age>=1">You are minor</p>
+
+<div *ngIf="isAdmin else user"> 
+<h1>Hello Admin</h1> 
+</div> 
+<ng-template #user> 
+    <h1>Hello User</h1> 
+</ng-template>
+
+<input type="number" placeholder="enter first number" [(ngModel)]="num1"/> 
+<input type="number" placeholder="enter second number" [(ngModel)]="num2"/> 
+
+<div *ngIf="num1>num2 else second"> 
+<h1>num1 is greater</h1> 
+</div> 
+<ng-template #second> 
+    <h1>num2 is greater</h1> 
+</ng-template>
+
+<!-- <h1>find the greatest num</h1> take 2 input from user <input type="text" [(ngModel)]="num1" placeholder="enter a num"/> <input type="text" [(ngModel)]="num2" placeholder="enter a num"/> <div *ngIf="num1>num2 else part2"> <h1>{{num1}} is greater</h1> </div> <ng-template #part2> <h1>{{num2}} is greater</h1> </ng-template> -->
+
+<h1>using ngFor</h1> 
+<h1 *ngFor="let num of numbers">{{num}}</h1> 
+<ol *ngFor="let name of names" > 
+    <li> {{name}}</li> 
+</ol> 
+<table> 
+    <thead> 
+        <th>EMp Id</th>
+         <th>EMp Name </th> 
+         <th>EMp Age</th> 
+    </thead> 
+        <tbody> 
+            <tr *ngFor="let employee of employees"> 
+                <td>{{employee.eid}}</td> 
+                <td>{{employee.ename}}</td> 
+                <td>{{employee.eage}}</td> 
+            </tr> 
+        </tbody> 
+</table>
+<div *ngFor="let employee of employees;first as f;last as l"> 
+<h1 style="background-color: palevioletred;" *ngIf="f||l else flag">{{employee.ename}} {{employee.eid}} {{employee.eage}}</h1> 
+<ng-template #flag> 
+    <h1 style="background-color: brown;" >{{employee.ename}} {{employee.eid}} {{employee.eage}}</h1> 
+</ng-template> 
+</div>
+
+<h1>using ngSwitch</h1> <br> 
+<input type="number" placeholder="enter a number" [(ngModel)]="dayValue"/> 
+<h3 class="mt-4">Day eneterd is {{dayValue}}</h3> 
+<div [ngSwitch]="dayValue"> 
+    <p *ngSwitchCase="1">SUNDAY</p> 
+    <p *ngSwitchCase="2">MONDAY</p> 
+    <p *ngSwitchCase="3">TUESDAY</p> 
+    <p *ngSwitchCase="4">WEDNESDAY</p> 
+    <p *ngSwitchCase="5">THURSDAY</p> 
+    <p *ngSwitchCase="6">FRIDAY</p> 
+    <p *ngSwitchCase="7">SATURDAY</p>
+    <p *ngSwitchDefault>INvalid num for Day</p>  
+</div>

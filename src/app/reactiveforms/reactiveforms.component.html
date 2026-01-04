@@ -1,0 +1,13 @@
+<form [formGroup]="addLoanTypeForm"> 
+    <label>Loan Name</label> 
+    <input type="text" id="lname" formControlName="lname"/><br/>
+    <div class="alert alert-danger" *ngIf="namectrl.untouched&&namectrl.invalid">NAme not found</div>
+    
+    <label>Loan Decsription</label> 
+    <textarea formControlName="ldesc"></textarea><br/> 
+    <div class="alert alert-danger" *ngIf="decctrl.untouched&&decctrl.invalid">Discription not found</div>
+    <div class="alert alert-danger" *ngIf="decctrl.hasError('minlength')">Discription should have minimum 5 characters</div>
+
+    <button (click)="getLoanDetails()">Add Loan</button> 
+    <button (click)="loadLoanDetails()">Load Loan Sample</button> 
+</form>

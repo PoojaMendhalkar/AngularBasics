@@ -1,0 +1,19 @@
+<h1>Welcome to Github user List</h1> 
+<button (click)="getAllUser()">Get User As Observable</button> 
+<button (click)="getAllUserP()">Get User Promises</button>
+<table> 
+    <thead> 
+        <tr> 
+            <th>ID</th> 
+            <th>Name</th> 
+            <th>Profile</th>
+        </tr>  
+    </thead>  
+    <tbody>  
+    <tr *ngFor="let u of usersp">  
+        <td>{{u.id}}</td>  
+        <td>{{u.login}}</td>  
+        <td>{{u.html_url}}</td>  
+    </tr>  
+    </tbody>  
+</table>

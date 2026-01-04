@@ -1,0 +1,13 @@
+<p>product works!</p>
+<!-- <div>
+    <a routerLink="/product/111/milk/80?company='amul'&&type='cowmilk'">Milk</a><br>
+    <a routerLink="/product/222/maggee/60?company='adhirwad'&&type='atamaggee'">Maggee</a><br>
+    <a routerLink="/product/333/pizza/150?company='dominos'&&type='cornpizza'">Pizza</a><br>
+</div> -->
+
+<div> 
+    <a [routerLink]="['/product',123,'milk',45]" [queryParams]="{pCompany:'nestle',pType:'tonedmilk'}">Milk</a>
+    <br/><br/> 
+    <a [routerLink]="['/product',124,'maggie',25]" [queryParams]="{pCompany:'maggie',pType:'maida'}">Maggie</a>
+    <br/><br/> 
+</div>
